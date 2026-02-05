@@ -1,0 +1,5 @@
+The Hobbit,J.R.R. Tolkien,Allen & Unwin,1937,10.99
+1984,George Orwell,Secker & Warburg,1949,9.99
+Clean Code,Robert C. Martin,Prentice Hall,2008,42.50
+Effective Java,Joshua Bloch,Addison-Wesley,2018,45.00
+The Catcher in the Rye,J.D. Salinger,Little Brown,1951,8.99
